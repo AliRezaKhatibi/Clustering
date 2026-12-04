@@ -1,0 +1,121 @@
+file,family,seed,n,features,reference_groups,unassigned,description
+blobs_42.csv,blobs,42,120,2,3,0,Separated spherical groups
+blobs_43.csv,blobs,43,120,2,3,0,Separated spherical groups
+blobs_44.csv,blobs,44,120,2,3,0,Separated spherical groups
+blobs_45.csv,blobs,45,120,2,3,0,Separated spherical groups
+blobs_46.csv,blobs,46,120,2,3,0,Separated spherical groups
+blobs_47.csv,blobs,47,120,2,3,0,Separated spherical groups
+blobs_48.csv,blobs,48,120,2,3,0,Separated spherical groups
+blobs_49.csv,blobs,49,120,2,3,0,Separated spherical groups
+overlap_42.csv,overlap,42,120,2,3,0,Overlapping groups
+overlap_43.csv,overlap,43,120,2,3,0,Overlapping groups
+overlap_44.csv,overlap,44,120,2,3,0,Overlapping groups
+overlap_45.csv,overlap,45,120,2,3,0,Overlapping groups
+overlap_46.csv,overlap,46,120,2,3,0,Overlapping groups
+overlap_47.csv,overlap,47,120,2,3,0,Overlapping groups
+overlap_48.csv,overlap,48,120,2,3,0,Overlapping groups
+overlap_49.csv,overlap,49,120,2,3,0,Overlapping groups
+anisotropic_42.csv,anisotropic,42,120,2,3,0,Elongated rotated groups
+anisotropic_43.csv,anisotropic,43,120,2,3,0,Elongated rotated groups
+anisotropic_44.csv,anisotropic,44,120,2,3,0,Elongated rotated groups
+anisotropic_45.csv,anisotropic,45,120,2,3,0,Elongated rotated groups
+anisotropic_46.csv,anisotropic,46,120,2,3,0,Elongated rotated groups
+anisotropic_47.csv,anisotropic,47,120,2,3,0,Elongated rotated groups
+anisotropic_48.csv,anisotropic,48,120,2,3,0,Elongated rotated groups
+anisotropic_49.csv,anisotropic,49,120,2,3,0,Elongated rotated groups
+unequal_density_42.csv,unequal_density,42,120,2,3,0,Different within-group dispersion
+unequal_density_43.csv,unequal_density,43,120,2,3,0,Different within-group dispersion
+unequal_density_44.csv,unequal_density,44,120,2,3,0,Different within-group dispersion
+unequal_density_45.csv,unequal_density,45,120,2,3,0,Different within-group dispersion
+unequal_density_46.csv,unequal_density,46,120,2,3,0,Different within-group dispersion
+unequal_density_47.csv,unequal_density,47,120,2,3,0,Different within-group dispersion
+unequal_density_48.csv,unequal_density,48,120,2,3,0,Different within-group dispersion
+unequal_density_49.csv,unequal_density,49,120,2,3,0,Different within-group dispersion
+imbalanced_42.csv,imbalanced,42,120,2,3,0,Unequal group sizes
+imbalanced_43.csv,imbalanced,43,120,2,3,0,Unequal group sizes
+imbalanced_44.csv,imbalanced,44,120,2,3,0,Unequal group sizes
+imbalanced_45.csv,imbalanced,45,120,2,3,0,Unequal group sizes
+imbalanced_46.csv,imbalanced,46,120,2,3,0,Unequal group sizes
+imbalanced_47.csv,imbalanced,47,120,2,3,0,Unequal group sizes
+imbalanced_48.csv,imbalanced,48,120,2,3,0,Unequal group sizes
+imbalanced_49.csv,imbalanced,49,120,2,3,0,Unequal group sizes
+moons_42.csv,moons,42,120,2,2,0,Two nonlinear arcs
+moons_43.csv,moons,43,120,2,2,0,Two nonlinear arcs
+moons_44.csv,moons,44,120,2,2,0,Two nonlinear arcs
+moons_45.csv,moons,45,120,2,2,0,Two nonlinear arcs
+moons_46.csv,moons,46,120,2,2,0,Two nonlinear arcs
+moons_47.csv,moons,47,120,2,2,0,Two nonlinear arcs
+moons_48.csv,moons,48,120,2,2,0,Two nonlinear arcs
+moons_49.csv,moons,49,120,2,2,0,Two nonlinear arcs
+rings_42.csv,rings,42,120,2,2,0,Concentric rings
+rings_43.csv,rings,43,120,2,2,0,Concentric rings
+rings_44.csv,rings,44,120,2,2,0,Concentric rings
+rings_45.csv,rings,45,120,2,2,0,Concentric rings
+rings_46.csv,rings,46,120,2,2,0,Concentric rings
+rings_47.csv,rings,47,120,2,2,0,Concentric rings
+rings_48.csv,rings,48,120,2,2,0,Concentric rings
+rings_49.csv,rings,49,120,2,2,0,Concentric rings
+spirals_42.csv,spirals,42,120,2,2,0,Interleaved spirals
+spirals_43.csv,spirals,43,120,2,2,0,Interleaved spirals
+spirals_44.csv,spirals,44,120,2,2,0,Interleaved spirals
+spirals_45.csv,spirals,45,120,2,2,0,Interleaved spirals
+spirals_46.csv,spirals,46,120,2,2,0,Interleaved spirals
+spirals_47.csv,spirals,47,120,2,2,0,Interleaved spirals
+spirals_48.csv,spirals,48,120,2,2,0,Interleaved spirals
+spirals_49.csv,spirals,49,120,2,2,0,Interleaved spirals
+outliers_42.csv,outliers,42,120,2,2,15,Blobs with uniform anomalies
+outliers_43.csv,outliers,43,120,2,2,15,Blobs with uniform anomalies
+outliers_44.csv,outliers,44,120,2,2,15,Blobs with uniform anomalies
+outliers_45.csv,outliers,45,120,2,2,15,Blobs with uniform anomalies
+outliers_46.csv,outliers,46,120,2,2,15,Blobs with uniform anomalies
+outliers_47.csv,outliers,47,120,2,2,15,Blobs with uniform anomalies
+outliers_48.csv,outliers,48,120,2,2,15,Blobs with uniform anomalies
+outliers_49.csv,outliers,49,120,2,2,15,Blobs with uniform anomalies
+high_dim_42.csv,high_dim,42,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_43.csv,high_dim,43,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_44.csv,high_dim,44,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_45.csv,high_dim,45,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_46.csv,high_dim,46,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_47.csv,high_dim,47,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_48.csv,high_dim,48,120,8,3,0,Signal mixed with irrelevant dimensions
+high_dim_49.csv,high_dim,49,120,8,3,0,Signal mixed with irrelevant dimensions
+manifold_42.csv,manifold,42,120,3,3,0,Curved three-dimensional surface
+manifold_43.csv,manifold,43,120,3,3,0,Curved three-dimensional surface
+manifold_44.csv,manifold,44,120,3,3,0,Curved three-dimensional surface
+manifold_45.csv,manifold,45,120,3,3,0,Curved three-dimensional surface
+manifold_46.csv,manifold,46,120,3,3,0,Curved three-dimensional surface
+manifold_47.csv,manifold,47,120,3,3,0,Curved three-dimensional surface
+manifold_48.csv,manifold,48,120,3,3,0,Curved three-dimensional surface
+manifold_49.csv,manifold,49,120,3,3,0,Curved three-dimensional surface
+uniform_null_42.csv,uniform_null,42,120,2,0,120,No generated clusters
+uniform_null_43.csv,uniform_null,43,120,2,0,120,No generated clusters
+uniform_null_44.csv,uniform_null,44,120,2,0,120,No generated clusters
+uniform_null_45.csv,uniform_null,45,120,2,0,120,No generated clusters
+uniform_null_46.csv,uniform_null,46,120,2,0,120,No generated clusters
+uniform_null_47.csv,uniform_null,47,120,2,0,120,No generated clusters
+uniform_null_48.csv,uniform_null,48,120,2,0,120,No generated clusters
+uniform_null_49.csv,uniform_null,49,120,2,0,120,No generated clusters
+grid_42.csv,grid,42,120,2,9,0,Nine spatial cells
+grid_43.csv,grid,43,120,2,9,0,Nine spatial cells
+grid_44.csv,grid,44,120,2,9,0,Nine spatial cells
+grid_45.csv,grid,45,120,2,9,0,Nine spatial cells
+grid_46.csv,grid,46,120,2,9,0,Nine spatial cells
+grid_47.csv,grid,47,120,2,9,0,Nine spatial cells
+grid_48.csv,grid,48,120,2,9,0,Nine spatial cells
+grid_49.csv,grid,49,120,2,9,0,Nine spatial cells
+mixed_scale_42.csv,mixed_scale,42,120,2,3,0,Features with incompatible units
+mixed_scale_43.csv,mixed_scale,43,120,2,3,0,Features with incompatible units
+mixed_scale_44.csv,mixed_scale,44,120,2,3,0,Features with incompatible units
+mixed_scale_45.csv,mixed_scale,45,120,2,3,0,Features with incompatible units
+mixed_scale_46.csv,mixed_scale,46,120,2,3,0,Features with incompatible units
+mixed_scale_47.csv,mixed_scale,47,120,2,3,0,Features with incompatible units
+mixed_scale_48.csv,mixed_scale,48,120,2,3,0,Features with incompatible units
+mixed_scale_49.csv,mixed_scale,49,120,2,3,0,Features with incompatible units
+bridges_42.csv,bridges,42,120,2,2,15,Two groups connected by a sparse bridge
+bridges_43.csv,bridges,43,120,2,2,15,Two groups connected by a sparse bridge
+bridges_44.csv,bridges,44,120,2,2,15,Two groups connected by a sparse bridge
+bridges_45.csv,bridges,45,120,2,2,15,Two groups connected by a sparse bridge
+bridges_46.csv,bridges,46,120,2,2,15,Two groups connected by a sparse bridge
+bridges_47.csv,bridges,47,120,2,2,15,Two groups connected by a sparse bridge
+bridges_48.csv,bridges,48,120,2,2,15,Two groups connected by a sparse bridge
+bridges_49.csv,bridges,49,120,2,2,15,Two groups connected by a sparse bridge

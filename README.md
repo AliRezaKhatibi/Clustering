@@ -69,14 +69,14 @@ The same nonlinear geometry can give strikingly different partitions. No method 
 
 | Geometry | Illustration | Geometry | Illustration |
 |---|---|---|---|
-| Spherical | <img src="assets/blobs.svg" width="180"> | Overlapping | <img src="assets/overlap.svg" width="180"> |
-| Anisotropic | <img src="assets/anisotropic.svg" width="180"> | Imbalanced | <img src="assets/imbalanced.svg" width="180"> |
-| Moons | <img src="assets/moons.svg" width="180"> | Rings | <img src="assets/rings.svg" width="180"> |
-| Spirals | <img src="assets/spirals.svg" width="180"> | Outliers | <img src="assets/outliers.svg" width="180"> |
-| Unequal density | <img src="assets/unequal_density.svg" width="180"> | High dimensional | <img src="assets/high_dim.svg" width="180"> |
-| Manifold | <img src="assets/manifold.svg" width="180"> | Null | <img src="assets/uniform_null.svg" width="180"> |
-| Grid | <img src="assets/grid.svg" width="180"> | Mixed scale | <img src="assets/mixed_scale.svg" width="180"> |
-| Bridges | <img src="assets/bridges.svg" width="180"> | | |
+| Spherical | <img src="assets/blobs.svg" width="180" alt="Spherical clusters"> | Overlapping | <img src="assets/overlap.svg" width="180" alt="Overlapping clusters"> |
+| Anisotropic | <img src="assets/anisotropic.svg" width="180" alt="Elongated anisotropic clusters"> | Imbalanced | <img src="assets/imbalanced.svg" width="180" alt="Unequal cluster sizes"> |
+| Moons | <img src="assets/moons.svg" width="180" alt="Two interlocking crescent-shaped clusters"> | Rings | <img src="assets/rings.svg" width="180" alt="Concentric ring-shaped clusters"> |
+| Spirals | <img src="assets/spirals.svg" width="180" alt="Intertwined spiral clusters"> | Outliers | <img src="assets/outliers.svg" width="180" alt="Clusters with isolated outliers"> |
+| Unequal density | <img src="assets/unequal_density.svg" width="180" alt="Clusters with differing point densities"> | High dimensional | <img src="assets/high_dim.svg" width="180" alt="Projection of high-dimensional data"> |
+| Manifold | <img src="assets/manifold.svg" width="180" alt="Projected manifold geometry"> | Null | <img src="assets/uniform_null.svg" width="180" alt="Uniform null data without planted clusters"> |
+| Grid | <img src="assets/grid.svg" width="180" alt="Grid-arranged clusters"> | Mixed scale | <img src="assets/mixed_scale.svg" width="180" alt="Clusters at different feature scales"> |
+| Bridges | <img src="assets/bridges.svg" width="180" alt="Clusters connected by bridge points"> | | |
 
 See the [manifest](data/synthetic/manifest.csv) and [data dictionary](docs/data.md).
 
